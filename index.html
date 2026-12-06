@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
-  <title>Kickoff · Run Your League Like A Pro</title>
+  <title>Kickoff · Run Every Matchday</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
@@ -293,79 +293,78 @@
   <div class="absolute top-1/3 left-1/4 w-96 h-96 bg-lime/10 rounded-full blur-[120px] pointer-events-none"></div>
   <div class="absolute bottom-0 right-1/3 w-64 h-64 bg-lime/5 rounded-full blur-[80px] pointer-events-none"></div>
 
-  <div class="max-w-7xl mx-auto px-6 md:px-10 w-full relative z-10 py-14">
-    <div class="grid md:grid-cols-2 gap-16 items-center">
-      <div>
-        <h1 class="font-display text-[5rem] md:text-[7rem] leading-[0.9] text-white mb-8 tracking-wide hero-title">
-          RUN <br/>
-          <span class="text-lime">YOUR</span><br/>
-          LEAGUE.
+  <div class="max-w-7xl mx-auto px-6 md:px-10 w-full relative z-10 py-10 md:py-14">
+    <div class="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+      <div class="text-center md:text-left">
+        <h1 class="font-display text-[4rem] sm:text-[5rem] md:text-[7rem] leading-[0.92] text-white mb-5 tracking-wide hero-title">
+          RUN <span class="text-lime">EVERY</span><br/>
+          MATCHDAY.
         </h1>
-        <p class="text-white/50 text-lg leading-relaxed mb-10 max-w-md">
-          The tournament manager built for people who play, not people who admin. Brackets, standings, and stats handled in seconds.
+        <p class="text-white/50 text-base sm:text-lg leading-relaxed mb-7 max-w-md mx-auto md:mx-0">
+          Street football leagues, knockout cups, and EA FC console nights — brackets, standings, and player stats handled in seconds.
         </p>
-        <div class="flex flex-wrap items-center gap-4">
-          <a href="https://kickoff-pwa.vercel.app/" class="glow-btn bg-lime text-pitch px-8 py-4 rounded-xl font-bold text-base inline-flex items-center gap-2 group">
+        <div class="flex flex-wrap items-center justify-center md:justify-start gap-3 sm:gap-4">
+          <a href="https://kickoff-pwa.vercel.app/" class="glow-btn bg-lime text-pitch px-7 sm:px-8 py-3.5 sm:py-4 rounded-xl font-bold text-base inline-flex items-center gap-2 group">
             <span>Open Web App</span>
             <span aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
           </a>
-          <button onclick="openModal()" class="border border-white/15 hover:border-lime hover:bg-lime/10 text-white px-6 py-4 rounded-xl font-semibold text-base inline-flex items-center gap-2 transition-colors">
+          <button onclick="openModal()" class="border border-white/15 hover:border-lime hover:bg-lime/10 text-white px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl font-semibold text-base inline-flex items-center gap-2 transition-colors">
             <i class="fab fa-android text-lime"></i>
             <span>Android APK</span>
           </button>
         </div>
-        <p class="mt-5 text-sm italic text-white/45 max-w-md leading-relaxed">
+        <p class="mt-4 text-sm italic text-white/45 max-w-md mx-auto md:mx-0 leading-relaxed">
           Our native mobile app is coming to app stores soon &mdash; in the meantime, use the full web app and add it to your home screen for the native experience.
         </p>
       </div>
 
-      <div class="hidden md:block">
+      <div class="max-w-md mx-auto w-full md:max-w-none">
         <div class="bg-card rounded-2xl border border-white/[0.08] overflow-hidden shadow-2xl">
-          <div class="px-6 py-4 flex items-center justify-between border-b border-white/[0.06]">
+          <div class="px-5 sm:px-6 py-3.5 sm:py-4 flex items-center justify-between border-b border-white/[0.06]">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-lime animate-pulse"></span>
               <span class="text-white/40 text-xs font-semibold uppercase tracking-widest">Matchweek 12</span>
             </div>
             <span class="text-lime text-xs font-bold bg-lime/10 px-3 py-1 rounded-full">Live</span>
           </div>
-          <div class="px-8 py-8">
-            <div class="flex items-center justify-between gap-6">
-              <div class="flex-1 text-center">
-                <div class="w-14 h-14 bg-blue-500 rounded-2xl mx-auto mb-3 flex items-center justify-center text-white font-bold text-lg">RD</div>
-                <div class="text-white font-semibold text-sm">Red Dragons</div>
-                <div class="text-white/30 text-xs mt-1">Home</div>
+          <div class="px-4 sm:px-8 py-6 sm:py-8">
+            <div class="flex items-center justify-between gap-3 sm:gap-6">
+              <div class="flex-1 text-center min-w-0">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 bg-blue-500 rounded-2xl mx-auto mb-2.5 sm:mb-3 flex items-center justify-center text-white font-bold text-base sm:text-lg">RD</div>
+                <div class="text-white font-semibold text-xs sm:text-sm truncate">Red Dragons</div>
+                <div class="text-white/30 text-[11px] sm:text-xs mt-1">Home</div>
               </div>
-              <div class="text-center">
-                <div class="font-display text-7xl text-white tracking-wider leading-none">3<span class="text-white/20 mx-2">:</span>1</div>
-                <div class="text-white/30 text-xs mt-2 font-medium">72'</div>
+              <div class="text-center shrink-0">
+                <div class="font-display text-5xl sm:text-7xl text-white tracking-wider leading-none">3<span class="text-white/20 mx-1.5 sm:mx-2">:</span>1</div>
+                <div class="text-white/30 text-xs mt-1.5 sm:mt-2 font-medium">72'</div>
               </div>
-              <div class="flex-1 text-center">
-                <div class="w-14 h-14 bg-red-500 rounded-2xl mx-auto mb-3 flex items-center justify-center text-white font-bold text-lg">BK</div>
-                <div class="text-white font-semibold text-sm">Blue Knights</div>
-                <div class="text-white/30 text-xs mt-1">Away</div>
+              <div class="flex-1 text-center min-w-0">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 bg-red-500 rounded-2xl mx-auto mb-2.5 sm:mb-3 flex items-center justify-center text-white font-bold text-base sm:text-lg">BK</div>
+                <div class="text-white font-semibold text-xs sm:text-sm truncate">Blue Knights</div>
+                <div class="text-white/30 text-[11px] sm:text-xs mt-1">Away</div>
               </div>
             </div>
-            <div class="mt-6 pt-6 border-t border-white/[0.06] space-y-3">
-              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3 text-xs">
-                <div class="flex justify-end items-center gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>Marcus J. <span class="text-white/30">(Red Dragons)</span></span></div>
+            <div class="mt-5 sm:mt-6 pt-5 sm:pt-6 border-t border-white/[0.06] space-y-2.5 sm:space-y-3">
+              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 text-[11px] sm:text-xs">
+                <div class="flex justify-end items-center gap-1.5 sm:gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>Marcus J. <span class="text-white/30 hidden sm:inline">(Red Dragons)</span></span></div>
                 <div class="text-white/30 text-center">23'</div><div></div>
               </div>
-              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3 text-xs">
-                <div class="flex justify-end items-center gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>David K. <span class="text-white/30">(Red Dragons)</span></span></div>
+              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 text-[11px] sm:text-xs">
+                <div class="flex justify-end items-center gap-1.5 sm:gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>David K. <span class="text-white/30 hidden sm:inline">(Red Dragons)</span></span></div>
                 <div class="text-white/30 text-center">41'</div><div></div>
               </div>
-              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3 text-xs">
+              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 text-[11px] sm:text-xs">
                 <div></div>
                 <div class="text-white/30 text-center">56'</div>
-                <div class="flex justify-start items-center gap-2 text-white/60"><i class="fas fa-futbol text-white text-[10px]"></i><span>S. Miller <span class="text-white">(Blue Knights)</span></span></div>
+                <div class="flex justify-start items-center gap-1.5 sm:gap-2 text-white/60"><i class="fas fa-futbol text-white text-[10px]"></i><span>S. Miller <span class="text-white hidden sm:inline">(Blue Knights)</span></span></div>
               </div>
-              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-3 text-xs">
-                <div class="flex justify-end items-center gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>Marcus J. <span class="text-white/30">(Red Dragons)</span></span></div>
+              <div class="grid grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 text-[11px] sm:text-xs">
+                <div class="flex justify-end items-center gap-1.5 sm:gap-2 text-white/60"><i class="fas fa-futbol text-lime text-[10px]"></i><span>Marcus J. <span class="text-white/30 hidden sm:inline">(Red Dragons)</span></span></div>
                 <div class="text-white/30 text-center">68'</div><div></div>
               </div>
             </div>
           </div>
-          <div class="px-6 py-4 bg-white/[0.02] border-t border-white/[0.06] grid grid-cols-3 gap-4 text-center">
+          <div class="px-5 sm:px-6 py-3.5 sm:py-4 bg-white/[0.02] border-t border-white/[0.06] grid grid-cols-3 gap-4 text-center">
             <div><div class="font-display text-xl text-lime">62%</div><div class="text-white/30 text-[10px] uppercase tracking-wider mt-0.5">Possession</div></div>
             <div><div class="font-display text-xl text-white">7</div><div class="text-white/30 text-[10px] uppercase tracking-wider mt-0.5">Shots</div></div>
             <div><div class="font-display text-xl text-white">2</div><div class="text-white/30 text-[10px] uppercase tracking-wider mt-0.5">Yellow</div></div>
