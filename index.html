@@ -245,10 +245,10 @@
     </div>
 
     <div class="flex items-center gap-3">
-      <!-- DOWNLOAD BUTTON (desktop) triggers modal -->
-      <button onclick="openModal()" class="hidden md:block bg-lime text-pitch px-5 py-2.5 rounded-lg text-sm font-bold hover:bg-white transition-colors">
-        Download App
-      </button>
+      <!-- OPEN WEB APP BUTTON (desktop) -->
+      <a href="https://kickoff-pwa.vercel.app/" class="hidden md:inline-flex items-center gap-2 bg-lime text-pitch px-5 py-2.5 rounded-lg text-sm font-bold hover:bg-white transition-colors">
+        Open Web App
+      </a>
       <button onclick="document.getElementById('mobile-menu').classList.toggle('open')" class="md:hidden text-white p-2 text-xl">
         <i class="fas fa-bars"></i>
       </button>
@@ -259,8 +259,8 @@
     <a href="#features" class="block text-white/70 font-medium">Features</a>
     <a href="#standings" class="block text-white/70 font-medium">Standings</a>
     <a href="#how-it-works" class="block text-white/70 font-medium">How It Works</a>
-    <!-- mobile download triggers modal -->
-    <button onclick="openModal()" class="block bg-lime text-pitch text-center py-3 rounded-lg font-bold mt-2 w-full">Download App</button>
+    <!-- mobile open web app CTA -->
+    <a href="https://kickoff-pwa.vercel.app/" class="block bg-lime text-pitch text-center py-3 rounded-lg font-bold mt-2 w-full">Open Web App &rarr;</a>
   </div>
 </nav>
 
@@ -304,12 +304,19 @@
         <p class="text-white/50 text-lg leading-relaxed mb-10 max-w-md">
           The tournament manager built for people who play, not people who admin. Brackets, standings, and stats handled in seconds.
         </p>
-        <div class="flex flex-wrap gap-4">
-          <button onclick="openModal()" class="glow-btn bg-lime text-pitch px-8 py-4 rounded-xl font-bold text-base inline-flex items-center gap-2 group">
-            Download App
-            <i class="fas fa-download text-sm group-hover:translate-y-0.5 transition-transform"></i>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="https://kickoff-pwa.vercel.app/" class="glow-btn bg-lime text-pitch px-8 py-4 rounded-xl font-bold text-base inline-flex items-center gap-2 group">
+            <span>Open Web App</span>
+            <span aria-hidden="true" class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+          </a>
+          <button onclick="openModal()" class="border border-white/15 hover:border-lime hover:bg-lime/10 text-white px-6 py-4 rounded-xl font-semibold text-base inline-flex items-center gap-2 transition-colors">
+            <i class="fab fa-android text-lime"></i>
+            <span>Android APK</span>
           </button>
         </div>
+        <p class="mt-5 text-sm italic text-white/45 max-w-md leading-relaxed">
+          Our native mobile app is coming to app stores soon &mdash; in the meantime, use the full web app and add it to your home screen for the native experience.
+        </p>
       </div>
 
       <div class="hidden md:block">
@@ -858,11 +865,14 @@
       </div>
       <div class="relative z-10">
         <h2 class="font-display text-5xl md:text-8xl text-pitch leading-none mb-4">READY TO<br/>PLAY?</h2>
-        <p class="text-pitch/60 text-lg mb-10 max-w-md mx-auto leading-relaxed">Download Kickoff and run your first tournament in under five minutes. iOS and Android.</p>
+        <p class="text-pitch/60 text-lg mb-10 max-w-md mx-auto leading-relaxed">Launch Kickoff in your browser and run your first tournament in under five minutes. Add it to your home screen on iOS or Android.</p>
         <div class="flex flex-col sm:flex-row gap-4 justify-center">
-          <!-- Download button triggers modal -->
-          <button onclick="openModal()" class="bg-pitch text-white px-8 py-4 rounded-xl font-bold text-sm flex items-center justify-center gap-3 hover:bg-pitch/80 transition-colors">
-            <i class="fab fa-android text-base"></i> Download App
+          <a href="https://kickoff-pwa.vercel.app/" class="bg-pitch text-white px-8 py-4 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 hover:bg-pitch/80 transition-colors">
+            <span>Open Web App</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+          <button onclick="openModal()" class="border-2 border-pitch/20 hover:border-pitch text-pitch px-7 py-4 rounded-xl font-bold text-sm inline-flex items-center justify-center gap-2 transition-colors">
+            <i class="fab fa-android text-base"></i> Download Android APK
           </button>
         </div>
       </div>
